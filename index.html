@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MeuDente</title>
+<meta name="description" content="Implantes, próteses e facetas na Meu Dente em Feira de Santana, Camaçari, Irecê, Jacobina, Barra da Estiva, Seabra e Porto Seguro. Agende no WhatsApp.">
+<meta property="og:title" content="Meu Dente Odontologia">
+<meta property="og:description" content="Implantes, próteses e facetas em sete cidades da Bahia. Agende sua consulta pelo WhatsApp.">
+<meta property="og:image" content="https://meudente.pages.dev/imagens/compartilhar.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="theme-color" content="#e30713">
+<link rel="icon" href="imagens/icone.svg">
+<link rel="preload" href="fontes/red-hat-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fontes/red-hat-text.woff2" as="font" type="font/woff2" crossorigin>
+<!-- Quando entrar o domínio próprio: troque https://meudente.pages.dev pelo domínio, aqui e em og:image, e tire a linha do noindex -->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "#grupo",
+   "name": "Meu Dente Odontologia",
+   "alternateName": "Grupo Meu Dente",
+   "logo": "https://meudente.pages.dev/imagens/logo.webp",
+   "sameAs": [
+    "https://www.instagram.com/clinicameudente/"
+   ]
+  },
+  {
+   "@type": "Dentist",
+   "name": "Meu Dente Odontologia Feira de Santana (Sampaio)",
+   "parentOrganization": {
+    "@id": "#grupo"
+   },
+   "image": "https://meudente.pages.dev/imagens/logo.webp",
+   "telephone": "+557531999030",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Av. Sampaio, 169, Centro",
+    "addressLocality": "Feira de Santana",
+    "addressRegion": "BA",
+    "addressCountry": "BR"
+   },
+   "sameAs": [
+    "https://www.instagram.com/clinicameudente/"
+   ]
+  },
+  {
+   "@type": "Dentist",
+   "name": "Meu Dente Odontologia Feira de Santana (Senhor dos Passos)",
+   "parentOrganization": {
+    "@id": "#grupo"
+   },
+   "image": "https://meudente.pages.dev/imagens/logo.webp",
+   "telephone": "0800 000 3039",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Av. Senhor dos Passos, 912, Centro",
+    "addressLocality": "Feira de Santana",
+    "addressRegion": "BA",
+    "addressCountry": "BR",
+    "postalCode": "44002-024"
+   },
+   "sameAs": [
+    "https://www.instagram.com/clinicameudente/"
+   ]
+  },
+  {
+   "@type": "Dentist",
+   "name": "Meu Dente Odontologia Camaçari",
+   "parentOrganization": {
+    "@id": "#grupo"
+   },
+   "image": "https://meudente.pages.dev/imagens/logo.webp",
+   "telephone": "+5571981232826",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Rua Adelina de Sá, 402, Centro",
+    "addressLocality": "Camaçari",
+    "addressRegion": "BA",
+    "addressCountry": "BR"
+   },
+   "sameAs": [
+    "https://www.instagram.com/meudentecamacari/"
+   ]
+  },
+  {
+   "@type": "Dentist",
+   "name": "Meu Dente Odontologia Irecê",
+   "parentOrganization": {
+    "@id": "#grupo"
+   },
+   "image": "https://meudente.pages.dev/imagens/logo.webp",
+   "telephone": "+5574999248669",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Av. Adolfo Moitinho, 119, Centro",
+    "addressLocality": "Irecê",
+    "addressRegion": "BA",
+    "addressCountry": "BR",
+    "postalCode": "44860-157"
+   },
+   "sameAs": [
+    "https://www.instagram.com/meudenteirece/"
+   ]
+  },
+  {
+   "@type": "Dentist",
+   "name": "Meu Dente Odontologia Jacobina",
+   "parentOrganization": {
+    "@id": "#grupo"
+   },
+   "image": "https://meudente.pages.dev/imagens/logo.webp",
+   "telephone": "+5574991400535",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Rua Senador Pedro Lago, 104, Centro",
+    "addressLocality": "Jacobina",
+    "addressRegion": "BA",
+    "addressCountry": "BR",
+    "postalCode": "44702-426"
+   },
+   "sameAs": [
+    "https://www.instagram.com/meudentejacobina/"
+   ]
+  },
+  {
+   "@type": "Dentist",
+   "name": "Meu Dente Odontologia Barra da Estiva",
+   "parentOrganization": {
+    "@id": "#grupo"
+   },
+   "image": "https://meudente.pages.dev/imagens/logo.webp",
+   "telephone": "+5577998036546",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Rua Dr. João Moisés de Oliveira, 46, Centro",
+    "addressLocality": "Barra da Estiva",
+    "addressRegion": "BA",
+    "addressCountry": "BR",
+    "postalCode": "46650-000"
+   },
+   "sameAs": [
+    "https://www.instagram.com/meudentebarradaestiva/"
+   ]
+  },
+  {
+   "@type": "Dentist",
+   "name": "Meu Dente Odontologia Seabra",
+   "parentOrganization": {
+    "@id": "#grupo"
+   },
+   "image": "https://meudente.pages.dev/imagens/logo.webp",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Rua Cônego João Pedro, 190, Centro",
+    "addressLocality": "Seabra",
+    "addressRegion": "BA",
+    "addressCountry": "BR"
+   }
+  },
+  {
+   "@type": "Dentist",
+   "name": "Meu Dente Odontologia Porto Seguro",
+   "parentOrganization": {
+    "@id": "#grupo"
+   },
+   "image": "https://meudente.pages.dev/imagens/logo.webp",
+   "telephone": "+5573998062636",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Rua da Matriz, 21, Frei Calixto",
+    "addressLocality": "Porto Seguro",
+    "addressRegion": "BA",
+    "addressCountry": "BR"
+   },
+   "sameAs": [
+    "https://www.instagram.com/meudenteportoseguro/"
+   ]
+  }
+ ]
+}
+</script>
+<style>
+@font-face { font-family: "Red Hat Display"; src: url(fontes/red-hat-display.woff2) format("woff2"); font-weight: 500 900; font-display: swap; }
+@font-face { font-family: "Red Hat Text"; src: url(fontes/red-hat-text.woff2) format("woff2"); font-weight: 400 700; font-display: swap; }
+:root {
+  --vermelho: #e30713;
+  --vinho: #a8040d;
+  --degrade: linear-gradient(100deg, #e8101b, #b3060f);
+  --rosa: #fdf0f0;
+  --grafite: #393c40;
+  --texto: #55595e;
+  --margem: max(clamp(1.25rem, 5vw, 4.5rem), calc(50vw - 41rem));
+  --titulo: "Red Hat Display", system-ui, sans-serif;
+}
+* { box-sizing: border-box; margin: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+body { font: 400 1.0625rem/1.6 "Red Hat Text", system-ui, sans-serif; color: var(--texto); background: #fff; }
+img, svg { display: block; max-width: 100%; height: auto; }
+a { color: inherit; }
+ul { list-style: none; padding: 0; }
+:focus-visible { outline: 3px solid #14151a; outline-offset: 3px; box-shadow: 0 0 0 3px #fff; }
+h1, h2, h3 { font-family: var(--titulo); color: var(--grafite); line-height: 1.1; letter-spacing: -.02em; text-wrap: balance; }
+h1, h2 { font-weight: 800; }
+h2 { font-size: clamp(2rem, 3.8vw, 3.1rem); }
+h3 { font-weight: 700; font-size: 1.25rem; letter-spacing: -.01em; }
+.faixa { padding: clamp(3.5rem, 7vw, 6rem) var(--margem); }
+.pular { position: absolute; left: -999px; z-index: 9; padding: 1rem; background: #fff; }
+.pular:focus { left: 0; }
+
+.botao { display: inline-flex; align-items: center; justify-content: center; gap: .9rem; min-height: 2.9rem; padding: .85rem 1.6rem; border: 2px solid transparent; border-radius: 99px; background: var(--vermelho); color: #fff; font: 700 1rem/1.3 "Red Hat Text", sans-serif; text-decoration: none; cursor: pointer; transition: background .15s, color .15s, transform .2s; }
+.botao:active { transform: scale(.97); }
+.botao:hover { background: var(--vinho); }
+.botao.seta { padding: .45rem .5rem .45rem 1.6rem; background: var(--degrade); }
+.botao.seta:hover { background: var(--vinho); }
+.botao.seta::after { content: ""; width: 2.5rem; height: 2.5rem; border-radius: 50%; background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23d20a15' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center/1.25rem no-repeat; transition: transform .2s; }
+.botao.seta:hover::after { transform: translateX(3px); }
+.botao.vazado { background: #ffffffb3; border-color: var(--vermelho); color: var(--vinho); }
+.botao.vazado:hover { background: var(--vermelho); color: #fff; }
+
+.insta::before { content: ""; flex: none; width: 1.5rem; height: 1.5rem; background: currentColor; -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2'%3E%3Crect x='3' y='3' width='18' height='18' rx='5'/%3E%3Ccircle cx='12' cy='12' r='4.2'/%3E%3Ccircle cx='17.200' cy='6.800' r='.6' fill='%23000'/%3E%3C/svg%3E") center/contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2'%3E%3Crect x='3' y='3' width='18' height='18' rx='5'/%3E%3Ccircle cx='12' cy='12' r='4.2'/%3E%3Ccircle cx='17.200' cy='6.800' r='.6' fill='%23000'/%3E%3C/svg%3E") center/contain no-repeat; }
+
+/* Topo */
+.topo { position: sticky; top: 0; z-index: 5; display: flex; align-items: center; gap: 1.75rem; height: 5rem; padding: 0 var(--margem); background: #fff; border-bottom: 1px solid #f3dede; }
+.marca { display: block; width: 15rem; overflow: visible; }
+#marca .vermelho { fill: var(--cor-marca, #ed1c24); }
+#marca .cinza { fill: var(--cor-marca, #818386); }
+.risco { fill: none; stroke: #fff; stroke-dasharray: 1 2; }
+.topo nav { display: flex; gap: 1.75rem; margin-left: auto; }
+.topo nav a { color: var(--grafite); font-weight: 500; text-decoration: none; padding: .5rem 0; background: linear-gradient(var(--vermelho), var(--vermelho)) 100% 100%/0 2px no-repeat; transition: background-size .35s cubic-bezier(.22, 1, .36, 1); }
+.topo nav a:hover, .topo nav a:focus-visible { background-position: 0 100%; background-size: 100% 2px; }
+.topo .botao { padding: .6rem 1.3rem; }
+/* Instagram no topo, só o símbolo; em tela larga fica no canto, fora da coluna do conteúdo */
+.topo .botao.insta { flex: none; width: 2.75rem; height: 2.75rem; min-height: 0; margin: 0; padding: 0; background: none; color: var(--vermelho); }
+.topo .botao.insta::before { width: 2rem; height: 2rem; }
+.topo .botao.insta:hover { color: var(--vinho); }
+@media (min-width: 90rem) { .topo .botao.insta { position: absolute; right: 1rem; } }
+.flutuante { position: fixed; right: 1.25rem; bottom: 1.25rem; z-index: 6; width: 3.6rem; height: 3.6rem; padding: 0; border-color: #fff; box-shadow: 0 .4rem 1.2rem #0005; }
+.flutuante::before { width: 1.8rem; height: 1.8rem; }
+.zap { cursor: pointer; }
+.zap::before { content: ""; background: currentColor; --icone: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z'/%3E%3C/svg%3E") center/contain no-repeat; -webkit-mask: var(--icone); mask: var(--icone); }
+#cidades { inset: auto 1.25rem 5.6rem auto; width: 17rem; max-height: calc(100vh - 6.6rem); padding: 1.1rem 1.25rem .6rem; border: 0; border-radius: 1.25rem; background: #fff; color: var(--grafite); box-shadow: 0 .6rem 2.4rem #0005; }
+#cidades a { display: flex; align-items: center; min-height: 2.9rem; border-top: 1px solid #f0d5d6; color: var(--vinho); font-weight: 500; text-decoration: none; }
+#cidades a:hover { text-decoration: underline; text-underline-offset: .25rem; }
+#cidades p { margin-bottom: .7rem; font-weight: 700; }
+
+/* Abertura */
+.abertura { position: relative; display: flex; align-items: center; min-height: min(42rem, calc(100svh - 5rem)); padding: 3rem var(--margem); overflow: hidden; }
+.abertura > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 100% 22%; }
+.abertura::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(90deg, #fff 22%, #ffffffd9 38%, #fff0 56%); }
+.abertura > div { position: relative; z-index: 2; }
+.abertura .texto { width: min(34rem, 48%); }
+.abertura h1 { margin: 0 0 1.2rem; font-size: clamp(2.6rem, 4.9vw, 4.4rem); line-height: 1; letter-spacing: -.035em; text-wrap: initial; }
+.abertura h1 span { display: block; }
+.abertura h1 span + span { font-size: 1.17em; background: var(--degrade); -webkit-background-clip: text; background-clip: text; color: transparent; padding-bottom: .12em; }
+.abertura p { font-size: 1.15rem; color: var(--grafite); }
+.abertura .acoes { display: flex; flex-wrap: wrap; gap: 1rem; margin: 2rem 0; }
+.reais { display: inline-flex; align-items: center; gap: 1rem; color: var(--grafite); font-weight: 500; text-underline-offset: .25rem; }
+.reais span { display: flex; }
+.reais img { width: 3rem; height: 3rem; border: 3px solid #fff; border-radius: 50%; object-fit: cover; }
+.reais img + img { margin-left: -.8rem; }
+
+/* Tratamentos */
+.tratamentos { background: linear-gradient(115deg, #c90812, #8f020a); color: #fff; display: grid; grid-template-columns: 1fr 2.1fr; gap: 3rem; align-items: center; }
+.tratamentos h2, .tratamentos h3 { color: #fff; }
+.tratamentos .intro p { margin: 1.1rem 0 1.8rem; }
+.tratamentos .botao { background: #fff; color: var(--vinho); }
+.tratamentos .botao:hover { background: var(--rosa); }
+.tratamentos ul { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.1rem; align-items: center; }
+.tratamentos li { overflow: hidden; border-radius: 1.25rem; background: #fff; }
+.tratamentos li > img, .tratamentos li > svg { width: 100%; height: 12.5rem; object-fit: cover; }
+.tratamentos li div { padding: 1.3rem 1.3rem 1.5rem; }
+.tratamentos li h3 { color: var(--grafite); }
+.tratamentos li p { margin-top: .4rem; color: var(--texto); font-size: 1rem; line-height: 1.5; }
+.tratamentos .destaque { box-shadow: 0 1.5rem 3rem #4d000566; }
+.tratamentos .destaque > svg { height: 16rem; background: radial-gradient(circle at 50% 40%, #fff, #f9c9cb); }
+
+/* Clínica */
+.clinica { display: grid; grid-template-columns: 1fr 1.05fr; gap: clamp(2rem, 5vw, 5rem); align-items: center; }
+.clinica .intro { margin-top: 1.1rem; max-width: 34rem; }
+.motivos { padding: 0; list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 2.4rem; }
+.motivos li { padding-top: 1rem; border-top: 3px solid var(--vermelho); }
+.motivos h3 { font-size: 1.15rem; }
+.motivos p { margin-top: .35rem; font-size: 1rem; line-height: 1.5; }
+.retrato > img { width: 100%; height: clamp(22rem, 36vw, 30rem); object-fit: cover; object-position: 45% 50%; border-radius: 1.5rem; }
+
+.numeros { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 1.5rem; }
+.numeros div { display: flex; flex-direction: column-reverse; justify-content: flex-end; }
+.numeros dd { margin: 0; font: 800 2.6rem/1.1 var(--titulo); letter-spacing: -.02em; color: var(--vermelho); }
+.numeros dt { color: var(--grafite); }
+
+/* Planos */
+.planos { display: grid; grid-template-columns: .85fr 1fr; gap: 3rem; align-items: center; padding-top: 0; padding-left: 0; scroll-margin-top: 2rem; }
+.planos > img { display: block; width: 100%; max-width: 44rem; height: auto; -webkit-mask: linear-gradient(#0000, #000 18% 85%, #0000); mask: linear-gradient(#0000, #000 18% 85%, #0000); }
+.planos ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr)); gap: .75rem; margin: 1.8rem 0 1.4rem; }
+.planos .botao { margin-top: 1.4rem; }
+.planos li { display: grid; justify-items: center; gap: .6rem; padding: 1rem .6rem .7rem; border: 1px solid #f0d5d6; border-radius: .9rem; background: #fff; color: var(--texto); font-size: .9rem; line-height: 1.2; text-align: center; }
+.planos li img { width: 100%; max-width: 7rem; height: 2.5rem; object-fit: contain; }
+
+/* Resultados */
+.resultados { background: var(--rosa); }
+.resultados header { display: grid; grid-template-columns: 1.1fr 1fr; gap: 1rem 4rem; align-items: end; margin-bottom: 2.4rem; }
+.fotos { display: grid; grid-template-columns: 1fr 1fr 1.35fr; gap: 1.1rem; }
+.fotos img { width: 100%; height: clamp(18rem, 32vw, 27rem); object-fit: cover; border-radius: 1.25rem; }
+.resultados footer { align-items: center; display: flex; flex-wrap: wrap; justify-content: space-between; gap: .75rem 2rem; margin-top: 1.4rem; }
+
+/* Agendar */
+.agendar { display: grid; grid-template-columns: 22rem 1fr; gap: clamp(2rem, 4vw, 4rem); align-items: start; }
+.agendar form { position: sticky; top: min(6.5rem, 100vh - 39.5rem); padding: 2rem; border-radius: 1.5rem; background: linear-gradient(150deg, #e30713, #9d030b); color: #fff; }
+.agendar form h2 { color: #fff; font-size: 2rem; }
+.agendar form p { margin: .7rem 0 1.4rem; }
+.agendar label { display: block; margin-bottom: 1.1rem; font-weight: 500; }
+.agendar :is(input, select) { width: 100%; margin-top: .35rem; padding: .85rem 1rem; border: 0; border-radius: .8rem; background: #fff; color: var(--grafite); font: inherit; }
+.agendar form .botao { width: 100%; background: #fff; color: var(--vinho); }
+.agendar form .botao:hover { background: var(--rosa); }
+#unidades { scroll-margin-top: 1.5rem; }
+#unidades li { display: grid; grid-template-columns: .9fr 1.2fr 21.5rem; gap: .4rem 1.5rem; align-items: center; padding: 1.15rem 0; border-top: 1px solid #f0d5d6; }
+#unidades ul { margin-top: 1.6rem; border-bottom: 1px solid #f0d5d6; }
+#unidades li p { font-size: 1rem; line-height: 1.5; }
+#unidades .acoes { display: flex; flex-wrap: wrap; justify-content: flex-end; align-items: center; gap: .6rem 1.2rem; white-space: nowrap; }
+#unidades .acoes a:not(.botao) { display: inline-flex; align-items: center; min-height: 2.9rem; color: var(--vinho); font-weight: 500; text-underline-offset: .25rem; }
+#unidades .mapa { grid-column: 1 / -1; margin-top: .6rem; animation: entra .4s; }
+#unidades iframe { display: block; width: 100%; height: 20rem; border: 0; border-radius: 1rem; background: var(--rosa); }
+#unidades .botao { padding: .6rem 1.1rem; font-size: 1rem; }
+@media (min-width: 44.01rem) { #unidades .acoes > :last-child { min-width: 13.55rem; justify-content: center; } }
+
+.rodape { display: grid; grid-template-columns: 1.6fr 1fr 1.2fr; gap: 2.5rem 4rem; padding: 3.5rem var(--margem) 6rem; background: var(--vermelho); color: #fff; font-size: 1rem; }
+.rodape .marca { --cor-marca: #fff; margin-bottom: 1.1rem; }
+.rodape .marca + p { max-width: 21rem; }
+.rodape h2 { margin-bottom: .6rem; color: #fff; font: 700 1rem/1.3 "Red Hat Text", sans-serif; letter-spacing: 0; }
+.rodape :is(a, button) { display: flex; align-items: center; width: fit-content; min-height: 2.5rem; padding: 0; border: 0; background: none; color: #fff; font: inherit; text-decoration: none; cursor: pointer; }
+.rodape :is(a, button):hover { text-decoration: underline; text-underline-offset: .25rem; }
+.rodape :focus-visible { outline-color: #fff; box-shadow: none; }
+.rodape address { margin-bottom: .3rem; font-style: normal; }
+.rodape .fim { grid-column: 1 / -1; padding-top: 1.4rem; border-top: 1px solid #fff5; font-size: .9rem; }
+@media (max-width: 62rem) { .rodape { grid-template-columns: 1fr 1fr; } .rodape > div:first-child { grid-column: 1 / -1; } }
+@media (max-width: 30rem) { .rodape { grid-template-columns: 1fr; gap: 2rem; } }
+
+@media (max-width: 75rem) {
+  .topo nav { display: none; }
+  .abertura .texto { width: 36%; }
+  .topo .botao { margin-left: auto; }
+  .agendar { grid-template-columns: 1fr; }
+  .agendar form { position: static; }
+}
+@media (max-width: 62rem) {
+  .abertura { flex-direction: column; align-items: stretch; padding: 2.2rem 0 0; min-height: 0; }
+  .abertura::before { display: none; }
+  .abertura .texto { width: auto; padding: 0 var(--margem); order: 0; }
+  .abertura > img { position: static; order: 1; height: clamp(19rem, 60vw, 30rem); margin-top: 1.5rem; object-position: 78% 30%; }
+  .tratamentos, .clinica, .planos, .resultados header { grid-template-columns: 1fr; }
+  .planos { padding-top: clamp(3.5rem, 7vw, 6rem); }
+  .planos > img { display: none; }
+  .planos > div { margin-left: var(--margem); }
+}
+@media (max-width: 44rem) {
+  html { scroll-padding-top: 4.25rem; }
+  .topo { height: 4.25rem; gap: .75rem; }
+  .topo > a:first-child { flex: none; padding: .5rem 0; }
+  .topo .marca { width: clamp(7.5rem, 100vw - 15.2rem, 11.25rem); }
+  .planos ul { grid-template-columns: repeat(3, 1fr); gap: .5rem; }
+  .planos li { padding: .8rem .4rem .6rem; font-size: .8rem; }
+  .topo .botao { padding: .3rem .8rem; font-size: .9rem; line-height: 1.2; text-align: center; }
+  .abertura .acoes .botao { width: 100%; }
+  .abertura .acoes .seta { justify-content: space-between; }
+  .tratamentos .destaque > svg { height: auto; }
+  .tratamentos ul { grid-template-columns: 1fr; }
+  .motivos { grid-template-columns: 1fr; gap: 1.4rem; }
+    .fotos { grid-template-columns: 1fr 1fr; gap: .6rem; }
+  .fotos img { height: 15rem; }
+  .fotos img:last-child { grid-column: 1 / -1; }
+  #unidades li { grid-template-columns: 1fr; }
+  #unidades .acoes { display: grid; grid-template-columns: minmax(0, 15rem) 6.2rem; justify-content: start; gap: .75rem; margin-top: .4rem; }
+  #unidades .acoes > :last-child { order: -1; }
+  #unidades .botao { padding-inline: .5rem; text-align: center; white-space: normal; }
+}
+
+/* Animação de abertura */
+/* O site fica invisível até a logo terminar. Uma cortina fixa não cobre a área atrás da barra do Safari no iPhone. */
+.intro main { animation: some .45s 1.35s backwards; }
+.intro .topo { animation: borda .4s 1.6s backwards; }
+.intro .topo > a:first-child { animation: voo .7s 1.25s cubic-bezier(.65, 0, .2, 1) backwards; }
+.intro .risco { animation: risca .55s .1s cubic-bezier(.5, 0, .4, 1) backwards; }
+.intro #risco-vermelho .risco { animation-duration: .45s; animation-delay: .5s; }
+.intro .letras { animation: revela .45s .75s linear backwards; }
+.intro .abertura h1 span { animation: sobe-linha .75s 1.6s cubic-bezier(.22, 1, .36, 1) backwards; }
+.intro .abertura h1 span + span { animation-delay: 1.7s; }
+.intro :is(.topo nav a, .topo .botao, .abertura p, .abertura .acoes, .reais, .flutuante) { animation: entra .6s var(--espera, 1.8s) cubic-bezier(.22, 1, .36, 1) backwards; }
+.intro .topo nav a:nth-child(2) { --espera: 1.87s; }
+.intro .topo nav a:nth-child(3) { --espera: 1.94s; }
+.intro .topo nav a:nth-child(4) { --espera: 2.01s; }
+.intro .topo .botao { --espera: 2.08s; }
+.intro .abertura .acoes { --espera: 1.9s; }
+.intro .reais { --espera: 2s; }
+.intro .flutuante { --espera: 2.3s; }
+@keyframes some { from { opacity: 0; } }
+@keyframes borda { from { border-color: #fff; } }
+@keyframes voo { from { transform: translate(var(--x), var(--y)) scale(var(--s)); } }
+@keyframes revela { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
+@keyframes risca { from { stroke-dashoffset: 1; } }
+@keyframes sobe-linha { from { transform: translateY(120%); clip-path: inset(-20% -5% 100%); } to { clip-path: inset(-20% -5%); } }
+@keyframes entra { from { opacity: 0; transform: translateY(1rem); } }
+@media (min-width: 62.01rem) { .intro .abertura > img { animation: assenta 1.6s 1.3s cubic-bezier(.22, 1, .36, 1) backwards; } }
+@keyframes assenta { from { transform: scale(1.07); } }
+
+/* Carrossel de tratamentos. Sem JavaScript, ficam os três cartões lado a lado. */
+.cartoes { min-width: 0; }
+.tratamentos { overflow: hidden; }
+.tratamentos .carrossel { --lado: 5.75rem; --vao: 1.25rem; --x: calc(var(--lado) + var(--vao)); container-type: inline-size; display: block; position: relative; height: 25rem; touch-action: pan-y; user-select: none; }
+.carrossel li { --t: .7s cubic-bezier(.22, 1, .36, 1); position: absolute; top: 50%; left: calc(100% + 4rem); width: var(--lado); height: 78%; overflow: visible; opacity: 0; pointer-events: none; transform: translateY(-50%); transition: left var(--t), width var(--t), height var(--t), opacity .4s; }
+.carrossel li[data-d="-2"] { left: calc(-4rem - var(--lado)); }
+.carrossel li:is([data-d="-1"], [data-d="0"], [data-d="1"]) { opacity: 1; pointer-events: auto; }
+.carrossel li[data-d="-1"] { left: calc(var(--x) - var(--vao) - var(--lado)); cursor: pointer; }
+.carrossel li[data-d="1"] { left: calc(100% - var(--x) + var(--vao)); cursor: pointer; }
+.carrossel li[data-d="0"] { left: var(--x); width: calc(100% - 2 * var(--x)); height: 100%; }
+/* Emenda entre os cartões */
+.carrossel li:is([data-d="-1"], [data-d="1"])::after { content: ""; position: absolute; top: calc(50% - 1.3rem); left: calc(100% - 1px); width: calc(var(--vao) + 2px); height: 2.6rem; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 37.3' preserveAspectRatio='none'%3E%3Cpath fill='%23fff' d='M0 0s1.200 13.600 10 13.600S20 0 20 0v37.300s-1.200-13.600-10-13.600S0 37.300 0 37.300z'/%3E%3C/svg%3E") 0/100% 100%; }
+.carrossel li[data-d="1"]::after { left: auto; right: calc(100% - 1px); }
+.tratamentos .carrossel li > :is(img, svg) { position: absolute; top: .6rem; right: .6rem; width: calc(100% - 1.2rem); height: calc(100% - 1.2rem); border-radius: .85rem; transition: width var(--t), height var(--t); -webkit-user-drag: none; }
+.tratamentos .carrossel li[data-d="0"] > :is(img, svg) { width: 46%; }
+.tratamentos .carrossel li div { position: absolute; left: 0; top: 50%; width: calc((100cqw - 2 * var(--x)) * .54 - .6rem); padding: 0 1.4rem 0 2rem; transform: translate(-1.5rem, -50%); opacity: 0; transition: opacity .12s, transform var(--t); }
+.tratamentos .carrossel li[data-d="0"] div { transform: translateY(-50%); opacity: 1; transition: opacity .4s .2s, transform var(--t) .1s; }
+.carrossel h3 { font-size: 1.8rem; }
+.carrossel.vendo li[data-d="0"] .coroa { animation: encaixa 1.9s .4s cubic-bezier(.65, 0, .35, 1); }
+.carrossel.vendo li[data-d="0"] .pino { animation: fixa 1.9s .4s cubic-bezier(.65, 0, .35, 1); }
+@keyframes encaixa { 25%, 65% { transform: translateY(-20px); } }
+@keyframes fixa { 25% { transform: translateY(-9px); } 60%, 100% { transform: none; } }
+.pontos { display: flex; align-items: center; justify-content: center; margin-top: .6rem; }
+.pontos button { display: grid; place-items: center; min-width: 1.75rem; height: 2.75rem; padding: 0 .3rem; border: 0; background: none; cursor: pointer; }
+.pontos span { width: .6rem; height: .6rem; overflow: hidden; border-radius: 99px; background: #ffffff73; transition: width .3s; }
+.pontos [aria-current="true"] span { width: 5rem; }
+.pontos i { display: none; height: 100%; border-radius: 99px; background: #fff; transform-origin: 0; }
+.pontos [aria-current="true"] i { display: block; animation: enche 3.5s linear; }
+.cartoes:is(:hover, .parado) .pontos i, .carrossel:not(.vendo) + .pontos i { animation-play-state: paused; }
+@keyframes enche { from { transform: scaleX(0); } }
+.pausa { width: 2.75rem; }
+.pausa::before { content: ""; width: .8rem; height: .9rem; border: solid #fff; border-width: 0 .25rem; }
+.parado .pausa::before { width: 0; height: 0; border-color: #0000 #0000 #0000 #fff; border-width: .5rem 0 .5rem .8rem; }
+@media (max-width: 75rem) { .tratamentos { grid-template-columns: 1fr; } }
+@media (max-width: 44rem) {
+  .tratamentos .carrossel { --lado: 4rem; --vao: .9rem; --x: 2.75rem; height: 28rem; margin: 0 calc(-1 * var(--margem)); }
+  .tratamentos .carrossel li[data-d="0"] > :is(img, svg) { width: calc(100% - 1.2rem); height: 60%; }
+  .tratamentos .carrossel li div { top: auto; bottom: 0; width: calc(100cqw - 2 * var(--x)); height: calc(40% - .6rem); padding: 1.1rem 1.25rem; transform: translateY(1rem); }
+  .tratamentos .carrossel li[data-d="0"] div { transform: none; }
+  .carrossel h3 { font-size: 1.4rem; }
+}
+/* Blocos que aparecem ao rolar a página */
+.surge { opacity: 0; }
+.surge.agora { animation: surge .8s calc(var(--vez) * .09s) cubic-bezier(.22, 1, .36, 1) both; }
+@keyframes surge { from { opacity: 0; transform: translateY(3.5rem); } to { opacity: 1; transform: none; } }
+@media print { .surge { opacity: 1; } }
+
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; animation: none !important; } .pausa { display: none !important; } }
+</style>
+<script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.className = 'intro';</script>
+</head>
+<body>
+<a class="pular" href="#conteudo">Ir para o conteúdo</a>
+
+<header class="topo">
+  <a href="#conteudo"><svg class="marca" viewBox="0 0 814 196" role="img" aria-label="Meu Dente Odontologia, início">
+    <mask id="risco-cinza" maskUnits="userSpaceOnUse" x="-20" y="-20" width="200" height="230"><path class="risco" pathLength="1" stroke-width="30" d="M74 34C60 14 42 6 29 7C12 9 6 22 9 36C12 52 30 78 25 106C23 122 20 130 14 146L16 146C26 130 45 100 64 97C78 96 84 108 79 124C74 142 58 160 50 190"/></mask>
+    <mask id="risco-vermelho" maskUnits="userSpaceOnUse" x="-20" y="-20" width="200" height="230"><path class="risco" pathLength="1" stroke-width="38" d="M26 29C58 40 80 18 104 17C124 18 126 38 125 56C123 96 92 140 46 190"/></mask>
+    <g id="marca">
+      <path class="cinza" mask="url(#risco-cinza)" d="M16.7 137.6C21.1 134.4 25.7 120.1 27.1 114.6C31.1 99.8 30.6 84.5 26.9 69.6C23.7 56.9 17.5 43.9 17.9 30.5C18.4 10.8 40.1 12.1 53.6 17.9C57.6 19.6 60.9 22.2 64.5 24.6C66.9 18.4 58.3 12.8 53.8 9.6C41.5 1 25.5 -5 12.2 5.7C7.1 9.8 3.5 16.1 1.8 22.3C-4.9 45.3 7.6 60.1 15.6 79.9C18.2 86.2 19.8 92.8 20.6 99.7C21.5 108 20.7 116.2 18.8 124.4C17.8 128.6 15.1 133.4 16.7 137.6ZM21.2 136.2C24.9 135.8 28.1 131.6 30.6 129.1C38.3 121.2 56.9 97.3 69.2 109.3C73.7 113.6 73.1 119.9 72 125.5C69.5 138.2 62 149.7 57 161.5C55 166 51.5 172.6 53.5 177.4C55.1 175 55.9 172.1 57 169.5C58.5 166.4 60.1 163.3 61.9 160.4C71.4 144.8 89.3 127.3 86.2 107.5C85.5 103.2 83.7 99.1 80.5 96C76.9 92.5 72.5 90.5 67.5 90.5C51.2 90.6 39.4 110 31.4 121.9C29.8 124.2 28.2 126.7 26.4 128.9C25 130.6 22.8 132.2 21.7 134.2C21.4 134.9 21.4 135.4 21.2 136.2Z"/>
+      <path class="vermelho" mask="url(#risco-vermelho)" d="M34.2 28.7C34.4 29.8 34.4 30.6 35 31.5C37.8 35.8 50 36.2 54.5 36.2C61.8 36.1 68.7 34.3 75.7 32.2C86.8 28.9 99.1 23.4 107.5 35C114.5 44.7 113.3 61.5 111.2 72.6C105.6 101.8 88.2 134.5 71.4 158.9C66.9 165.6 61.9 172 56.2 177.7C54.8 179.1 53.3 180.2 52.6 182C53.2 182.2 53.5 182.5 54.2 182.4C56.5 182.1 61.1 177.1 62.9 175.4C71.7 167.2 80.3 158.7 88.1 149.6C111.3 122.6 132.9 92.1 136.2 55.6C137.6 40.6 134.9 18.3 119.3 11.2C99.6 2.1 80.6 21.9 63 27.5C56.3 29.6 48.7 30.6 41.7 29.7C39.1 29.3 36.8 28.4 34.2 28.7Z"/>
+      <g class="letras"><path class="vermelho" d="M162.5 48.5L162.5 145.5C162.5 147.2 164 148.2 165.5 148.2L165.5 148.2L172.5 148.2C173.9 148.2 175.5 147.1 175.5 145.5L175.5 145.5L175.5 61.5C175.5 61.4 176.5 60 176.8 60.5L176.8 60.5L185.3 78.5C187.8 83.8 190.5 89.2 193.1 94.5L193.1 94.5L199.5 107.5C200.6 109.8 204.1 118.5 206 119.5C207.3 120.2 209.1 120.1 210.5 120C212 119.9 213.2 119.9 214.4 118.9C215.9 117.4 218 111.6 219.1 109.5L219.1 109.5L226.5 94.5C226.9 93.8 227.1 93 227.5 92.2L227.5 92.2L231.5 84.2C233.6 80.1 235.5 75.9 237.5 71.8L237.5 71.8L242.5 61.6C242.9 60.9 244.2 59.6 244.2 61.5L244.2 61.5L244.2 144.5C244.2 146.6 245.2 148.2 247.5 148.2L247.5 148.2L255.5 148.2C257 148.2 258.2 147 258.2 145.5L258.2 145.5L258.2 49.5C258.2 48.7 257.6 46.5 256.5 46.5L256.5 46.5L239.5 46.5C237.4 46.5 234.8 53.8 233.9 55.5L233.9 55.5L228.7 66.5C227.1 69.8 225.5 73.2 223.9 76.5L223.9 76.5L218.7 87.5C217.8 89.4 211.4 103.1 210.5 103.3C210.2 103.4 210.1 102.8 209.9 102.5L209.9 102.5L203.3 89.5C203 88.8 202.6 88.2 202.3 87.5L202.3 87.5L193.5 69.5C193.1 68.8 192.9 68 192.5 67.2L192.5 67.2L182.7 47.5C182.5 47.1 180.9 46.5 180.5 46.5L180.5 46.5L164.5 46.5C163.9 46.5 162.5 47.9 162.5 48.5ZM425.5 49.5L425.5 144.5C425.5 145.3 426.5 147.5 427.5 147.5L427.5 147.5L460.5 147.5C463.4 147.5 466.6 147.2 469.5 146.8L469.5 146.8L476.5 145.9C479.8 145.4 483.2 144.1 486.3 142.8C504.1 135.1 515 115.7 514.2 96.5L514.2 96.5L513.9 89.5C513.7 84.3 511.7 78.7 509.5 74C499.5 52.7 479.5 47 457.5 47L457.5 47L428.5 47C427.4 47 425.5 48.3 425.5 49.5ZM690.5 53.5L690.5 70.5C690.5 73.9 680.2 69.4 680.2 75.5L680.2 75.5L680.2 86.5C680.2 92.3 690.5 88 690.5 91.5L690.5 91.5L690.5 123.5C690.5 134.7 693.7 144 705.2 147.4C707.8 148.1 710.8 149 713.5 149L713.5 149L724.5 149C727.5 149 736.8 148.6 736.8 144.5L736.8 144.5L736.8 136.5C736.8 131.8 732.4 133.6 729.5 134C727.5 134.3 725.5 134.3 723.5 134.1C716 133.4 713 127.5 713 120.5L713 120.5L713 91.5C713 90.9 713.8 89.8 714.5 89.8L714.5 89.8L730.5 89.8C732.2 89.8 733.8 88.2 733.8 86.5L733.8 86.5L733.8 75.5C733.8 73.7 732.4 72 730.5 72L730.5 72L714.5 72C713.9 72 713 71.1 713 70.5L713 70.5L713 53.5C713 51.4 711.6 50 709.5 50L709.5 50L694.5 50C692.5 50 690.5 51.3 690.5 53.5ZM450.5 64L459.5 64.2C473.9 64.4 486.9 72.2 491.2 86.3C492 88.8 492.8 91.8 492.8 94.5L492.8 94.5L492.8 100.5C492.8 101.5 492.4 102.6 492.2 103.6C490.3 113.3 484.8 121.8 475.9 126.4C474.8 127 473.7 127.7 472.5 128L472.5 128L466.5 129.6C463.9 130.3 460.2 130.5 457.5 130.5L457.5 130.5L449.5 130.5C447.8 130.5 446.8 129 446.8 127.5L446.8 127.5L446.8 67.5C446.8 65 448.1 64 450.5 64ZM267.8 111.5L268.1 118.5C268.2 120.8 269.1 123.4 269.8 125.6C274.8 141 289.8 149.5 305.5 149.8L305.5 149.8L312.5 150C313.4 150 314.6 150 315.5 149.8L315.5 149.8L321.5 148.9C324.1 148.5 335.7 145.4 337.2 143.7C337.8 143.1 338.2 142.3 338.2 141.5L338.2 141.5L338.2 134.5C338.2 129.4 328 135.8 325.3 136.8C317.5 139.6 309 140.4 300.8 138.6C292.3 136.7 285.6 131 282.8 122.6C282.3 121.1 279.6 111 282.5 111L282.5 111L336.5 111C338 111 339.8 110.3 339.8 108.5L339.8 108.5L339.8 102.5C339.8 88.7 332.6 75.5 318.8 71.7C316.5 71 313.9 70.2 311.5 70.2L311.5 70.2L305.5 70C281.6 69.3 266.9 88.9 267.8 111.5ZM518.5 113.5L519.1 119.5C519.3 122.3 520.5 125.3 521.6 127.9C527.7 142.1 542 147.9 556.5 149.2C560.8 149.6 565.2 150 569.5 149.5L569.5 149.5L575.5 148.9C578.8 148.5 593.5 145.6 593.5 141.5L593.5 141.5L593.5 129.5C593.5 127.2 590.6 127.2 589.1 127.7C587.8 128.1 586.5 129.1 585.2 129.7C579.3 132.7 572.2 134.7 565.5 134.3L565.5 134.3L559.5 133.9C552.9 133.5 546.1 129.3 543.2 123.3C542.5 122.1 539.4 113.5 542.5 113.5L542.5 113.5L591.5 113.5C593.8 113.5 595 111.6 595 109.5L595 109.5L594.8 100.5C594.8 98.1 594 95.4 593.5 93.1C589.7 77 575.4 69.1 559.5 69.8L559.5 69.8L552.5 70.2C550.1 70.3 547.5 71 545.2 71.7C529 76 520.1 89.3 518.7 105.5C518.5 108.1 518.2 110.8 518.5 113.5ZM633 76.5L627.5 80.6C624.5 82.8 627.9 72.2 622.5 72.2L622.5 72.2L606.5 72.2C604.2 72.2 603.2 74.6 603.2 76.5L603.2 76.5L603.2 143.5C603.2 144.6 603.9 147.5 605.5 147.5L605.5 147.5L623.5 147.5C624.7 147.5 625.8 145.5 625.8 144.5L625.8 144.5L625.8 94.5C625.8 92.1 631.7 89.8 633.6 89.1C640.9 86.7 650.9 88.2 651.9 97.5L651.9 97.5L652.5 103.5C652.7 105.4 652.8 107.6 652.8 109.5L652.8 109.5L652.8 144.5C652.8 145.9 653.9 147.5 655.5 147.5L655.5 147.5L672.5 147.5C674.1 147.5 675.2 145.9 675.2 144.5L675.2 144.5L675.2 95.5C675.2 71 651.1 62.8 633 76.5ZM736.8 110.5L737.2 117.5C737.3 120.8 738.6 124.6 739.9 127.6C747.3 145.5 767.9 150.5 785.5 149.5C792.6 149.2 799.5 148.1 806.3 145.8C808.2 145.1 812 144.2 812 141.5L812 141.5L812 130.5C812 128 810.2 126.9 807.9 127.5C805.7 128.1 803.5 129.9 801.3 130.8C793.6 134.1 784.9 135.2 776.6 133.7C770.2 132.6 764.3 129.1 761.4 123.1C760.5 121.2 757.6 113.5 761.5 113.5L761.5 113.5L810.5 113.5C814.8 113.5 813.2 106.8 813.2 104.5L813.2 104.5L813 98.5C813 97.2 812.4 95.7 812.1 94.5C808.6 77.3 794.5 69 777.5 69.8L777.5 69.8L770.5 70.2C768.2 70.3 765.5 71.1 763.3 71.7C745.9 76.8 736 92.6 736.8 110.5ZM347 75.5L347 121.5C347 137.1 354.7 149.7 371.5 150.1C374.9 150.2 378.4 150.1 381.7 149.2C386.2 148 390.6 145.6 394.4 142.9C395.1 142.3 397.4 139.9 398.5 140.5C401.2 141.8 397.2 148.2 402.5 148.2L402.5 148.2L409.5 148.2C411.7 148.2 412.8 146.6 412.8 144.5L412.8 144.5L412.8 75.5C412.8 73.5 411.5 72 409.5 72L409.5 72L402.5 72C401.2 72 399.5 73 399.5 74.5L399.5 74.5L399.5 127.5C399.5 132.9 381.9 138.8 377.5 138.9C363.1 139.5 360.2 130 360.2 117.5L360.2 117.5L360.2 74.5C360.2 73.2 358.7 72 357.5 72L357.5 72L350.5 72C348.3 72 347 73.3 347 75.5ZM324.5 102L283.5 102C278.4 102 283.5 91.5 285 89.5C289.8 83 297.6 79.9 305.5 79.8C312.9 79.8 320.6 82.3 324.3 89.2C325.6 91.5 329.2 102 324.5 102ZM570.5 101L542.5 101C539.2 101 542.2 92.9 542.9 91.4C545.7 86.1 551.6 83.3 557.5 83.2C563.2 83.1 568.7 86.1 571.2 91.4C572.2 93.6 574.7 101 570.5 101ZM789.5 101L761.5 101C757.1 101 760.3 93.1 761.5 91C764.6 85.8 770.6 83.1 776.5 83.2C782.2 83.3 787.5 86.4 789.7 91.8C790.4 93.3 792.6 101 789.5 101Z"/><path class="cinza" d="M261.5 167.4C243.9 170.8 248.7 199.6 269.3 194.7C286.2 190.6 281.2 163.6 261.5 167.4ZM302.5 169.5L302.5 193.5C302.5 194.2 303.9 195 304.5 195L304.5 195L314.5 195C332.8 195 334.2 167.2 312.5 167.2L312.5 167.2L304.5 167.2C303.3 167.2 302.5 168.4 302.5 169.5ZM360.5 167.2C342.3 170.6 346.9 199.2 367.3 194.8C384.8 191 379.4 163.7 360.5 167.2ZM401 169.5L401 193.5C401 195.3 404 195.3 404 193.5L404 193.5L404 175.5C404 173.1 406 175.6 406.5 176.1L406.5 176.1L420.5 193.9C421.3 194.9 424 195.5 424 193.5L424 193.5L424 169.5C424 166.7 421 166.7 421 169.5L421 169.5L421 186.5C421 190.3 418.4 186.1 417.5 184.9L417.5 184.9L403.6 167.5C402.4 166 401 168.6 401 169.5ZM446.5 170L452.5 170C453.4 170 454.8 170.3 454.8 171.5L454.8 171.5L454.8 193.5C454.8 195.2 457.8 195.3 457.8 193.5L457.8 193.5L457.8 171.5C457.8 170.8 458.9 170 459.5 170L459.5 170L465.5 170C467.6 170 467.6 167.2 465.5 167.2L465.5 167.2L446.5 167.2C444.8 167.2 444.8 170 446.5 170ZM497.5 167.2C478.8 170.4 483.5 199.5 504.3 194.7C521.3 190.8 516.1 164 497.5 167.2ZM537.5 169.5L537.5 193.5C537.5 194.2 538.9 195 539.5 195L539.5 195L554.5 195C556.2 195 556.2 192.2 554.5 192.2L554.5 192.2L542.5 192.2C541.8 192.2 540.8 191.2 540.8 190.5L540.8 190.5L540.8 169.5C540.8 166.6 537.5 166.8 537.5 169.5ZM585.5 167.3C567.2 170.7 572.6 200 593.2 194.6C610.1 190.3 604.4 163.8 585.5 167.3ZM648.5 190.5L648.5 182.5C648.5 181 645.5 181 645.5 182.5L645.5 182.5L645.5 189.5C645.5 191.8 638.9 192.2 637.5 192.2C631.7 191.9 627.1 187.3 627 181.5C626.9 175.8 630.8 170.9 636.6 170.1C641.5 169.4 645.8 172.7 646.5 172.6C647.2 172.5 647.7 172.1 647.8 171.4C648.1 169.2 644.3 168.2 642.7 167.7C637.7 166.3 631.6 167.4 627.7 171.2C619.4 179.5 625 194.1 636.5 195.1C639.1 195.3 648.5 194.6 648.5 190.5ZM673 168.5L673 193.5C673 195.3 676 195.3 676 193.5L676 193.5L676 168.5C676 166.7 673 166.7 673 168.5ZM709.1 168.5L705.9 175.5C704.4 178.9 702.7 182.1 701.2 185.5L701.2 185.5L697.5 193.8C696.8 195.4 700 194.7 700.6 194.1C702.7 192.3 701.8 187.8 705.5 187.8L705.5 187.8L717.5 187.8C720.4 187.8 719.9 194.5 723.5 194.9C724 194.9 724.4 194.7 724.6 194.3C725.1 193.5 718.9 181.3 718.2 179.5L718.2 179.5L714.7 171.5C713.9 169.8 713 166.9 710.7 167.3C710 167.4 709.4 167.9 709.1 168.5ZM261.7 170.5C276.2 166.7 282.3 187.5 269.2 191.6C253.7 196.6 247.7 174.1 261.7 170.5ZM315.5 192L307.5 192.2C306.6 192.2 305.5 191.5 305.5 190.5L305.5 190.5L305.5 170.5C305.5 170.1 306.2 170.2 306.6 170.2C309.5 169.8 312.6 169.8 315.4 170.2C329.1 172.2 327.9 191.7 315.5 192ZM360 170.5C374.5 165.9 380.9 187.8 367.3 191.7C352.4 196 346 174.9 360 170.5ZM496.7 170.5C511.9 166.6 517 187.7 504.2 191.7C488.4 196.5 483.1 174 496.7 170.5ZM585.2 170.5C599.1 165.9 606.2 186.9 593.1 191.5C578.1 196.8 570.9 175.3 585.2 170.5ZM715.5 185L706.5 185C703.9 185 707.7 178.6 708.1 177.6C708.6 176.6 710.1 172.1 711.3 172.3C712.2 172.5 713.7 176.5 714.1 177.4C714.6 178.5 718.4 185 715.5 185Z"/></g>
+    </g>
+  </svg></a>
+  <nav aria-label="Principal">
+    <a href="#tratamentos">Tratamentos</a>
+    <a href="#clinica">A clínica</a>
+    <a href="#planos">Planos</a>
+    <a href="#resultados">Resultados</a>
+  </nav>
+  <a class="botao" href="#unidades">Onde estamos</a>
+  <a class="botao insta" href="https://www.instagram.com/clinicameudente/" aria-label="Instagram da Meu Dente"></a>
+</header>
+<script>
+// Abertura: a logo começa grande no meio da tela e voa para o lugar dela no topo.
+{
+  const logo = document.querySelector('.topo a'), r = logo.getBoundingClientRect();
+  logo.style.setProperty('--x', innerWidth / 2 - r.left - r.width / 2 + 'px');
+  logo.style.setProperty('--y', innerHeight / 2 - r.top - r.height / 2 + 'px');
+  logo.style.setProperty('--s', Math.min(2.6, innerWidth * .75 / r.width));
+  // Quem já começar a rolar, tocar ou digitar pula a abertura
+  for (const e of ['wheel', 'touchstart', 'keydown']) addEventListener(e, () => document.documentElement.classList.remove('intro'), { once: true, passive: true });
+}
+</script>
+
+<main id="conteudo">
+  <section class="abertura">
+    <img src="imagens/abertura.webp" srcset="imagens/abertura-960.webp 960w, imagens/abertura.webp 1672w" sizes="(max-width: 62rem) max(100vw, 34rem), 100vw" width="1672" height="941" fetchpriority="high" alt="Mulher sorrindo, relaxada, na cadeira do dentista">
+    <div class="texto">
+      <h1><span>Seu sorriso em</span> <span>boas mãos</span></h1>
+      <p>A Meu Dente faz implantes, próteses e facetas em sete cidades da Bahia. Escolha a sua e marque a consulta.</p>
+      <div class="acoes">
+        <a class="botao seta" href="#agendar" data-origem="pelo início da página">Agende sua consulta</a>
+        <a class="botao vazado" href="#clinica">Conheça a clínica</a>
+      </div>
+      <a class="reais" href="#resultados"><span><img src="imagens/risada-mini.webp" width="144" height="144" alt=""><img src="imagens/senhora-mini.webp" width="144" height="144" alt=""></span>Veja sorrisos de pacientes</a>
+    </div>
+  </section>
+
+  <section class="faixa tratamentos" id="tratamentos">
+    <div class="intro">
+      <h2>Perdeu um dente ou quer corrigir o sorriso?</h2>
+      <p>Conte o seu caso para a unidade da sua cidade. O dentista examina sua boca antes de indicar o tratamento.</p>
+      <a class="botao" href="#agendar" data-origem="pela parte de tratamentos">Agende sua consulta</a>
+    </div>
+    <div class="cartoes"><ul>
+      <li>
+        <img src="imagens/sorriso.webp" width="960" height="639" loading="lazy" alt="Sorriso visto de perto">
+        <div><h3>Facetas</h3><p>São lâminas finas coladas nos dentes. Corrigem a cor, o formato e pequenos espaços.</p></div>
+      </li>
+      <li class="destaque">
+        <svg viewBox="0 0 240 256" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ilustração de um implante dentário">
+          <defs>
+            <linearGradient id="metal"><stop offset="0" stop-color="#7d858e"/><stop offset=".3" stop-color="#f2f5f7"/><stop offset=".55" stop-color="#b5bcc3"/><stop offset="1" stop-color="#666e77"/></linearGradient>
+            <linearGradient id="coroa" x1=".15" y1="0" x2=".9" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".6" stop-color="#f6f1ec"/><stop offset="1" stop-color="#d9cdc4"/></linearGradient>
+            <linearGradient id="gengiva" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ee8a90"/><stop offset="1" stop-color="#d95560"/></linearGradient>
+          </defs>
+          <path fill="url(#gengiva)" d="M0 142c36-16 64-12 88-2 18 8 46 8 64 0 24-10 52-14 88 2v114H0z"/>
+          <path fill="#f7dfc9" d="M0 172c40-12 70-8 92-2h56c22-6 52-10 92 2v84H0z"/>
+          <g class="pino">
+          <path fill="url(#metal)" d="M107 120h26l3 28h-32z"/>
+          <path fill="url(#metal)" d="M100 148h40l-3 70c-3 14-9 22-17 24-8-2-14-10-17-24z"/>
+          <path fill="none" stroke="#59616a" stroke-width="4" stroke-linecap="round" d="M97 162l46-7M98 176l45-7M98 190l44-7M100 204l41-7M102 218l36-7M107 231l26-5"/>
+          </g>
+          <g class="coroa">
+          <path fill="url(#coroa)" d="M120 38c-18-18-56-12-56 22 0 26 14 34 20 52 4 13 14 18 36 18s32-5 36-18c6-18 20-26 20-52 0-34-38-40-56-22z"/>
+          <path fill="none" stroke="#cfc3ba" stroke-width="3" stroke-linecap="round" d="M120 39c6 6 13 9 22 9"/>
+          <path fill="#fff" d="M78 50c5-9 14-11 20-9-9 4-14 12-15 23-5-2-7-8-5-14z"/>
+          </g>
+        </svg>
+        <div><h3>Implantes</h3><p>O dentista fixa um pino no osso. O pino segura o dente novo.</p></div>
+      </li>
+      <li>
+        <img src="imagens/perfil.webp" width="640" height="500" loading="lazy" alt="Sorriso visto de perfil">
+        <div><h3>Próteses</h3><p>A prótese repõe vários dentes ou a arcada inteira.</p></div>
+      </li>
+    </ul></div>
+  </section>
+
+  <section class="faixa clinica" id="clinica">
+    <div>
+      <h2>Como começa o seu tratamento</h2>
+      <p class="intro">O Grupo Meu Dente tem sede em Feira de Santana e atende em sete cidades da Bahia. O atendimento tem três etapas.</p>
+      <ol class="motivos">
+        <li><h3>Chame sua unidade</h3><p>Escolha a cidade e mande a mensagem. A equipe responde e marca o dia.</p></li>
+        <li><h3>Venha para a consulta</h3><p>Conte o que incomoda. O dentista examina sua boca e explica os tratamentos possíveis.</p></li>
+        <li><h3>Escolha o tratamento</h3><p>Você decide se quer começar e em que data.</p></li>
+      </ol>
+    </div>
+    <div>
+    <figure class="retrato">
+      <img src="imagens/sala.webp" width="1200" height="903" loading="lazy" alt="Consultório em tons de bege, com cadeira odontológica e radiografia na tela">
+    </figure>
+    <dl class="numeros">
+      <div><dt>anos de experiência</dt><dd>+12</dd></div>
+      <div><dt>cidades na Bahia</dt><dd>7</dd></div>
+    </dl>
+    </div>
+  </section>
+
+  <section class="faixa planos" id="planos">
+    <img src="imagens/dente.webp" width="1000" height="935" loading="lazy" alt="">
+    <div>
+    <h2>Planos odontológicos aceitos</h2>
+    <ul>
+      <li><img src="imagens/planos/amil.webp" width="112" height="40" loading="lazy" alt="">Amil</li>
+      <li><img src="imagens/planos/bb-dental.webp" width="112" height="40" loading="lazy" alt="">BB Dental</li>
+      <li><img src="imagens/planos/bradesco-dental.svg" width="112" height="40" loading="lazy" alt="">Bradesco Dental</li>
+      <li><img src="imagens/planos/care-plus.webp" width="112" height="40" loading="lazy" alt="">Care Plus</li>
+      <li><img src="imagens/planos/metlife.svg" width="112" height="40" loading="lazy" alt="">MetLife</li>
+      <li><img src="imagens/planos/odontoprev.svg" width="112" height="40" loading="lazy" alt="">OdontoPrev</li>
+      <li><img src="imagens/planos/porto-seguro.webp" width="112" height="40" loading="lazy" alt="">Porto Seguro</li>
+      <li><img src="imagens/planos/privian.webp" width="112" height="40" loading="lazy" alt="">Privian</li>
+      <li><img src="imagens/planos/santander.svg" width="112" height="40" loading="lazy" alt="">Santander</li>
+      <li><img src="imagens/planos/sulamerica.webp" width="112" height="40" loading="lazy" alt="">SulAmérica</li>
+      <li><img src="imagens/planos/unimed-odonto.webp" width="112" height="40" loading="lazy" alt="">Unimed Odonto</li>
+    </ul>
+    <p>Essa lista é de Feira de Santana, que aceita também outros planos. Camaçari aceita BB Dental, Bradesco Dental, OdontoPrev, Privian e outros.</p>
+    <a class="botao" href="#agendar" data-origem="pela parte de planos" data-assunto="Plano odontológico">Perguntar sobre meu plano</a>
+    </div>
+  </section>
+
+  <section class="faixa resultados" id="resultados">
+    <header>
+      <h2>Sorrisos dos nossos pacientes</h2>
+      <p>As fotos são de pacientes atendidos pela Meu Dente.</p>
+    </header>
+    <div class="fotos">
+      <img src="imagens/risada.webp" width="480" height="640" loading="lazy" alt="Paciente de cabelos cacheados rindo com os dentes à mostra">
+      <img src="imagens/senhora.webp" width="480" height="640" loading="lazy" alt="Paciente idosa sorrindo para a câmera">
+      <img src="imagens/sorriso.webp" width="960" height="639" loading="lazy" alt="Sorriso de uma paciente visto de perto">
+    </div>
+    <footer>
+      <span>Os resultados variam de pessoa para pessoa.</span>
+      <a class="botao insta" href="https://www.instagram.com/clinicameudente/">Ver mais casos no Instagram</a>
+    </footer>
+  </section>
+
+  <section class="faixa agendar" id="agendar">
+    <form>
+      <h2>Agende sua consulta</h2>
+      <p>Preencha e continue. A mensagem para a unidade já vai pronta com o seu nome.</p>
+      <label>Seu nome <input name="nome" required maxlength="60" autocomplete="name" autocapitalize="words"></label>
+      <label>Cidade <select name="cidade" required><option value="">Escolha sua cidade</option></select></label>
+      <label>Assunto <select name="assunto"><option>Primeira consulta</option><option>Implantes</option><option>Próteses</option><option>Facetas</option><option>Plano odontológico</option></select></label>
+      <button class="botao">Continuar</button>
+    </form>
+    <div id="unidades">
+      <h2>Nossas unidades</h2>
+      <ul>
+      <li>
+        <h3>Feira de Santana (Sampaio)</h3>
+        <p>Av. Sampaio, 169, Centro<br>Próximo à loja da Claro</p>
+        <div class="acoes"><a href="https://www.google.com/maps/search/?api=1&query=Av.+Sampaio+169+Centro+Feira+de+Santana+BA">Ver no mapa</a><a class="botao" href="https://wa.me/557531999030?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20consulta%20em%20Feira%20de%20Santana%20(Sampaio).%20Vim%20pelo%20site%2C%20pela%20lista%20de%20unidades.">Agendar no WhatsApp</a></div>
+      </li>
+      <li>
+        <h3>Feira de Santana (Senhor dos Passos)</h3>
+        <p>Av. Senhor dos Passos, 912, Centro<br>Na Galeria Marla</p>
+        <div class="acoes"><a href="https://www.google.com/maps/search/?api=1&query=Av.+Senhor+dos+Passos+912+Centro+Feira+de+Santana+BA">Ver no mapa</a><a class="botao" href="https://wa.me/557531999030?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20consulta%20em%20Feira%20de%20Santana%20(Senhor%20dos%20Passos).%20Vim%20pelo%20site%2C%20pela%20lista%20de%20unidades.">Agendar no WhatsApp</a></div>
+      </li>
+      <li>
+        <h3>Camaçari</h3>
+        <p>Rua Adelina de Sá, 402, Centro<br>Ao lado do Banco Itaú</p>
+        <div class="acoes"><a href="https://www.google.com/maps/search/?api=1&query=Rua+Adelina+de+S%C3%A1+402+Centro+Cama%C3%A7ari+BA">Ver no mapa</a><a class="botao" href="https://wa.me/5571981232826?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20consulta%20em%20Cama%C3%A7ari.%20Vim%20pelo%20site%2C%20pela%20lista%20de%20unidades.">Agendar no WhatsApp</a></div>
+      </li>
+      <li>
+        <h3>Irecê</h3>
+        <p>Av. Adolfo Moitinho, 119, Centro</p>
+        <div class="acoes"><a href="https://www.google.com/maps/search/?api=1&query=Meu+Dente+Irec%C3%AA%2C+Av.+Adolfo+Moitinho+119%2C+Irec%C3%AA+BA">Ver no mapa</a><a class="botao" href="https://wa.me/5574999248669?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20consulta%20em%20Irec%C3%AA.%20Vim%20pelo%20site%2C%20pela%20lista%20de%20unidades.">Agendar no WhatsApp</a></div>
+      </li>
+      <li>
+        <h3>Jacobina</h3>
+        <p>Rua Senador Pedro Lago, 104, Centro</p>
+        <div class="acoes"><a href="https://www.google.com/maps/search/?api=1&query=Clinica+Meu+Dente+-+Jacobina%2C+R.+Sen.+Pedro+Lago+104%2C+Jacobina+BA">Ver no mapa</a><a class="botao" href="https://wa.me/5574991400535?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20consulta%20em%20Jacobina.%20Vim%20pelo%20site%2C%20pela%20lista%20de%20unidades.">Agendar no WhatsApp</a></div>
+      </li>
+      <li>
+        <h3>Barra da Estiva</h3>
+        <p>Rua Dr. João Moisés de Oliveira, 46, Centro</p>
+        <div class="acoes"><a href="https://www.google.com/maps/search/?api=1&query=R.+Dr.+J.+M.+de+Oliveira%2C+46%2C+Barra+da+Estiva+-+BA">Ver no mapa</a><a class="botao" href="https://wa.me/5577998036546?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20consulta%20em%20Barra%20da%20Estiva.%20Vim%20pelo%20site%2C%20pela%20lista%20de%20unidades.">Agendar no WhatsApp</a></div>
+      </li>
+      <li>
+        <h3>Seabra</h3>
+        <p>Rua Cônego João Pedro, 190, Centro<br>Próximo ao Bradesco</p>
+        <div class="acoes"><a href="https://www.google.com/maps/search/?api=1&query=Rua+C%C3%B4nego+Jo%C3%A3o+Pedro+190+Centro+Seabra+BA">Ver no mapa</a><a class="botao" href="https://ig.me/m/clinicameudente">Agendar no Instagram</a></div>
+      </li>
+      <li>
+        <h3>Porto Seguro</h3>
+        <p>Rua da Matriz, 21, Frei Calixto<br>Próximo à Praça da Caixa d'Água</p>
+        <div class="acoes"><a href="https://www.google.com/maps/search/?api=1&query=Rua+da+Matriz+21+Frei+Calixto+Porto+Seguro+BA">Ver no mapa</a><a class="botao" href="https://wa.me/5573998062636?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20consulta%20em%20Porto%20Seguro.%20Vim%20pelo%20site%2C%20pela%20lista%20de%20unidades.">Agendar no WhatsApp</a></div>
+      </li>
+      <li>
+        <h3>Rio Real</h3>
+        <p>Praça Sen. Antônio Carlos Magalhães, 260, Centro<br>Em obras, ainda não inaugurou</p>
+        <div class="acoes"><a href="https://www.google.com/maps/search/?api=1&query=Cl%C3%ADnica+Meu+Dente+-+Rio+Real+Ba%2C+Pra%C3%A7a+Sen.+Ant%C3%B4nio+C+Magalh%C3%A3es%2C+260%2C+Rio+Real+BA">Ver no mapa</a><a href="https://www.instagram.com/meudenterioreal/">Acompanhar a obra</a></div>
+      </li>
+    </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div>
+    <svg class="marca" viewBox="0 0 814 196" role="img" aria-label="Meu Dente Odontologia"><use href="#marca"/></svg>
+    <p>Implantes, próteses e facetas em sete cidades da Bahia, há mais de 12 anos.</p>
+  </div>
+  <nav aria-label="Rodapé">
+    <h2>Navegação</h2>
+    <a href="#tratamentos">Tratamentos</a>
+    <a href="#clinica">A clínica</a>
+    <a href="#planos">Planos</a>
+    <a href="#resultados">Resultados</a>
+    <a href="#agendar" data-origem="pelo rodapé">Agendar consulta</a>
+  </nav>
+  <div>
+    <h2>Contato</h2>
+    <address>Av. Sampaio, 169, Centro<br>Feira de Santana, BA</address>
+    <a href="#unidades">Ver todas as unidades</a>
+    <button popovertarget="cidades">WhatsApp</button>
+    <a href="https://www.instagram.com/clinicameudente/">Instagram</a>
+  </div>
+  <!-- OBRIGATÓRIO antes de publicar: nome e CRO-BA do responsável técnico e CRO da clínica. Vale incluir também o CNPJ. -->
+  <p class="fim">© 2026 Meu Dente Odontologia</p>
+</footer>
+
+<button class="botao zap flutuante" popovertarget="cidades" aria-label="WhatsApp da Meu Dente"></button>
+<div id="cidades" popover><p>Fale com a unidade da sua cidade</p></div>
+
+<script>
+// As cidades e os contatos vêm da lista de unidades: para mudar, edite só a lista.
+const form = document.querySelector('form');
+let origem = 'pelo formulário de agendamento';
+for (const a of document.querySelectorAll('[data-origem]')) a.onclick = () => {
+  origem = a.dataset.origem;
+  if (a.dataset.assunto) form.assunto.value = a.dataset.assunto;
+};
+// O nome digitado entra na mensagem de qualquer botão do WhatsApp. O site não guarda o nome.
+const saudacao = () => {
+  const nome = form.nome.value.trim();
+  return nome ? `Olá, meu nome é ${nome}.` : 'Olá!';
+};
+document.addEventListener('click', e => {
+  const a = e.target.closest('a[href*="wa.me"]');
+  if (!a) return;
+  const [numero, texto] = a.href.split('?text=');
+  a.href = numero + '?text=' + encodeURIComponent(decodeURIComponent(texto).replace(/^Olá.*?(?= Gostaria de agendar)/, saudacao));
+});
+const contatos = {};
+for (const li of document.querySelectorAll('#unidades li')) {
+  const botao = li.querySelector('.botao');
+  if (!botao) continue; // Rio Real ainda não inaugurou
+  const cidade = li.querySelector('h3').textContent;
+  contatos[cidade] = botao.href;
+  form.cidade.add(new Option(cidade));
+  const a = document.createElement('a'); // lista do botão flutuante do WhatsApp
+  a.href = botao.href.replace('pela%20lista%20de%20unidades', 'pelo%20bot%C3%A3o%20do%20WhatsApp');
+  a.textContent = botao.href.includes('wa.me') ? cidade : cidade + ' (pelo Instagram)';
+  document.querySelector('#cidades').append(a);
+}
+// "Ver no mapa" abre o mapa na própria linha. Ele só carrega no clique, para o site continuar leve.
+for (const a of document.querySelectorAll('#unidades a[href*="google.com/maps"]')) {
+  a.role = 'button';
+  a.ariaExpanded = false;
+  a.onclick = e => {
+    e.preventDefault();
+    const li = a.closest('li'), aberto = li.querySelector('.mapa');
+    a.ariaExpanded = !aberto;
+    a.textContent = aberto ? 'Ver no mapa' : 'Fechar mapa';
+    if (aberto) return aberto.remove();
+    const mapa = document.createElement('div');
+    mapa.className = 'mapa';
+    mapa.innerHTML = '<iframe></iframe>';
+    mapa.firstChild.title = 'Mapa da unidade de ' + li.querySelector('h3').textContent;
+    mapa.firstChild.src = 'https://www.google.com/maps?output=embed&hl=pt-BR&z=16&q=' + encodeURIComponent(new URL(a.href).searchParams.get('query'));
+    li.append(mapa);
+  };
+  a.onkeydown = e => { if (e.key === ' ') { e.preventDefault(); a.click(); } };
+}
+form.cidade.onchange = () => {
+  const url = contatos[form.cidade.value] || '';
+  form.querySelector('button').textContent = url.includes('wa.me') ? 'Continuar no WhatsApp' : url ? 'Continuar no Instagram' : 'Continuar';
+};
+form.onsubmit = e => {
+  e.preventDefault();
+  let url = contatos[form.cidade.value];
+  if (url.includes('wa.me')) url = url.split('?')[0] + '?text=' + encodeURIComponent(`${saudacao()} Gostaria de agendar uma consulta em ${form.cidade.value}. Assunto: ${form.assunto.value}. Vim pelo site, ${origem}.`);
+  location.href = url;
+};
+
+// Carrossel de tratamentos: para mudar um cartão, edite só a lista no HTML.
+const lista = document.querySelector('.cartoes ul'), caixa = lista.parentElement;
+const originais = [...lista.children], total = originais.length;
+// A lista repetida deixa o cartão que sai por um lado voltar pelo outro sem cruzar a tela
+lista.append(...originais.map(li => li.cloneNode(true)));
+const cartoes = [...lista.children];
+const pontos = document.createElement('div');
+pontos.className = 'pontos';
+let atual = 1; // começa em Implantes
+const ir = passo => {
+  atual = (atual + passo + cartoes.length) % cartoes.length;
+  cartoes.forEach((li, i) => {
+    const d = (i - atual + cartoes.length) % cartoes.length;
+    li.dataset.d = d > cartoes.length / 2 ? d - cartoes.length : d;
+    li.ariaHidden = d !== 0;
+  });
+  originais.forEach((_, i) => pontos.children[i].setAttribute('aria-current', i === atual % total));
+};
+originais.forEach((li, i) => {
+  const b = document.createElement('button');
+  b.ariaLabel = 'Ver ' + li.querySelector('h3').textContent;
+  b.innerHTML = '<span><i></i></span>';
+  b.onclick = () => ir((i - atual % total + total + 1) % total - 1);
+  pontos.append(b);
+});
+const pausa = document.createElement('button');
+pausa.className = 'pausa';
+pausa.ariaLabel = 'Pausar a troca automática';
+pausa.onclick = () => pausa.ariaLabel = caixa.classList.toggle('parado') ? 'Retomar a troca automática' : 'Pausar a troca automática';
+pontos.append(pausa);
+pontos.addEventListener('animationend', () => ir(1)); // a barra encheu
+let inicio;
+lista.onpointerdown = e => inicio = e.clientX;
+lista.onpointerup = e => {
+  const arrasto = e.clientX - inicio;
+  if (Math.abs(arrasto) > 40) ir(arrasto < 0 ? 1 : -1);
+  else ir(+(e.target.closest('li')?.dataset.d ?? 0));
+};
+lista.after(pontos);
+ir(0);
+lista.classList.add('carrossel');
+new IntersectionObserver(([e]) => lista.classList.toggle('vendo', e.isIntersecting), { threshold: .5 }).observe(lista);
+
+// Ao rolar, cada bloco sobe e aparece quando entra na tela, uma vez só. Os que entram juntos vêm em fila.
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const vigia = new IntersectionObserver(entradas => {
+    let vez = 0;
+    for (const { target: bloco, isIntersecting } of entradas) {
+      if (!isIntersecting) continue;
+      vigia.unobserve(bloco);
+      bloco.style.setProperty('--vez', Math.min(vez++, 8));
+      bloco.classList.add('agora');
+      bloco.addEventListener('animationend', function fim(e) {
+        if (e.target !== bloco) return; // animação de um item de dentro
+        bloco.classList.remove('surge', 'agora');
+        bloco.removeEventListener('animationend', fim);
+      });
+    }
+  }, { rootMargin: '0px 0px -8%' });
+  for (const bloco of document.querySelectorAll(`.tratamentos .intro > *, .cartoes, .clinica h2, .clinica .intro, .motivos li, .retrato, .numeros div,
+    .planos > img, .planos h2, .planos li, .planos div > p, .planos .botao, .resultados header > *, .fotos img, .resultados footer, .agendar form, #unidades h2, #unidades li`)) {
+    bloco.classList.add('surge');
+    vigia.observe(bloco);
+  }
+}
+</script>
+</body>
+</html>
