@@ -305,8 +305,14 @@ h3 { font-weight: 700; font-size: 1.25rem; letter-spacing: -.01em; }
 /* Resultados */
 .resultados { background: var(--rosa); }
 .resultados header { display: grid; grid-template-columns: 1.1fr 1fr; gap: 1rem 4rem; align-items: end; margin-bottom: 2.4rem; }
-.fotos { display: grid; grid-template-columns: 1fr 1fr 1.35fr; gap: 1.1rem; }
-.fotos img { width: 100%; height: clamp(18rem, 32vw, 27rem); object-fit: cover; border-radius: 1.25rem; }
+/* Galeria de sorrisos: a fila anda sozinha e pausa com o mouse em cima. Sem animação (ou sem script), rola com o dedo. */
+.fotos { --vao: 1.1rem; overflow-x: auto; scrollbar-width: none; border-radius: 1.25rem; }
+.fotos > div { display: flex; gap: var(--vao); width: max-content; }
+.fotos img { flex: none; width: auto; height: clamp(18rem, 32vw, 27rem); object-fit: cover; border-radius: 1.25rem; }
+.fotos.sozinha { overflow: hidden; }
+.fotos.sozinha > div { animation: corre 70s linear infinite; }
+.fotos.sozinha:is(:hover, :focus) > div { animation-play-state: paused; }
+@keyframes corre { to { transform: translateX(calc(-50% - var(--vao) / 2)); } } /* a fila tem as fotos duas vezes: meia volta cai no mesmo desenho */
 .resultados footer { align-items: center; display: flex; flex-wrap: wrap; justify-content: space-between; gap: .75rem 2rem; margin-top: 1.4rem; }
 
 /* Agendar */
@@ -371,9 +377,8 @@ h3 { font-weight: 700; font-size: 1.25rem; letter-spacing: -.01em; }
   .tratamentos .destaque > svg { height: auto; }
   .tratamentos ul { grid-template-columns: 1fr; }
   .motivos { grid-template-columns: 1fr; gap: 1.4rem; }
-    .fotos { grid-template-columns: 1fr 1fr; gap: .6rem; }
-  .fotos img { height: 15rem; }
-  .fotos img:last-child { grid-column: 1 / -1; }
+  .fotos { --vao: .6rem; }
+  .fotos img { height: 17rem; }
   #unidades li { grid-template-columns: 1fr; }
   #unidades .acoes { display: grid; grid-template-columns: minmax(0, 15rem) 6.2rem; justify-content: start; gap: .75rem; margin-top: .4rem; }
   #unidades .acoes > :last-child { order: -1; }
@@ -593,13 +598,20 @@ h3 { font-weight: 700; font-size: 1.25rem; letter-spacing: -.01em; }
   <section class="faixa resultados" id="resultados">
     <header>
       <h2>Sorrisos dos nossos pacientes</h2>
-      <p>As fotos são de pacientes atendidos pela Meu Dente.</p>
     </header>
-    <div class="fotos">
+    <div class="fotos" tabindex="0" role="group" aria-label="Fotos de sorrisos de pacientes"><div>
       <img src="imagens/risada.webp" width="480" height="640" loading="lazy" alt="Paciente de cabelos cacheados rindo com os dentes à mostra">
-      <img src="imagens/senhora.webp" width="480" height="640" loading="lazy" alt="Paciente idosa sorrindo para a câmera">
+      <img src="imagens/sorrisos/bigode.webp" width="1081" height="720" loading="lazy" alt="Paciente idoso de bigode sorrindo">
+      <img src="imagens/sorrisos/oculos.webp" width="540" height="720" loading="lazy" alt="Paciente de óculos sorrindo para a câmera">
       <img src="imagens/sorriso.webp" width="960" height="639" loading="lazy" alt="Sorriso de uma paciente visto de perto">
-    </div>
+      <img src="imagens/senhora.webp" width="480" height="640" loading="lazy" alt="Paciente idosa sorrindo para a câmera">
+      <img src="imagens/sorrisos/perfil.webp" width="1080" height="720" loading="lazy" alt="Sorriso de uma paciente visto de perfil">
+      <img src="imagens/sorrisos/idosa-sorriso.webp" width="540" height="720" loading="lazy" alt="Sorriso de uma paciente idosa visto de perto">
+      <img src="imagens/sorrisos/coroa.webp" width="1080" height="720" loading="lazy" alt="Sorriso de uma paciente com coroa sobre implante">
+      <img src="imagens/sorrisos/idosa-risada.webp" width="540" height="720" loading="lazy" alt="Paciente idosa rindo, vista de perto">
+      <img src="imagens/sorrisos/diastema.webp" width="705" height="470" loading="lazy" alt="Sorriso de um paciente depois de fechar o espaço entre os dentes">
+      <img src="imagens/sorrisos/natural.webp" width="765" height="510" loading="lazy" alt="Sorriso de uma paciente depois do tratamento">
+    </div></div>
     <footer>
       <span>Os resultados variam de pessoa para pessoa.</span>
       <a class="botao insta" href="https://www.instagram.com/clinicameudente/">Ver mais casos no Instagram</a>
@@ -714,6 +726,11 @@ document.addEventListener('click', e => {
   const [numero, texto] = a.href.split('?text=');
   a.href = numero + '?text=' + encodeURIComponent(decodeURIComponent(texto).replace(/^Olá.*?(?= Gostaria de agendar)/, saudacao));
 });
+// Link para outro site abre em nova aba, para o nosso continuar aberto.
+document.addEventListener('click', e => {
+  const a = e.target.closest('a[href^="http"]');
+  if (a && a.host !== location.host) { a.target = '_blank'; a.rel = 'noopener'; }
+});
 const contatos = {};
 for (const li of document.querySelectorAll('#unidades li')) {
   const botao = li.querySelector('.botao');
@@ -753,8 +770,15 @@ form.onsubmit = e => {
   e.preventDefault();
   let url = contatos[form.cidade.value];
   if (url.includes('wa.me')) url = url.split('?')[0] + '?text=' + encodeURIComponent(`${saudacao()} Gostaria de agendar uma consulta em ${form.cidade.value}. Assunto: ${form.assunto.value}. Vim pelo site, ${origem}.`);
-  location.href = url;
+  window.open(url, '_blank', 'noopener');
 };
+
+// Galeria de sorrisos: repete as fotos para a fila andar sem emenda. Quem pediu menos animação fica com a fila parada.
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const fila = document.querySelector('.fotos > div');
+  fila.append(...[...fila.children].map(img => Object.assign(img.cloneNode(), { alt: '', ariaHidden: true })));
+  fila.parentElement.classList.add('sozinha');
+}
 
 // Carrossel de tratamentos: para mudar um cartão, edite só a lista no HTML.
 const lista = document.querySelector('.cartoes ul'), caixa = lista.parentElement;
@@ -816,7 +840,7 @@ if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
     }
   }, { rootMargin: '0px 0px -8%' });
   for (const bloco of document.querySelectorAll(`.tratamentos .intro > *, .cartoes, .clinica h2, .clinica .intro, .motivos li, .retrato, .numeros div,
-    .planos > img, .planos h2, .planos li, .planos div > p, .planos .botao, .resultados header > *, .fotos img, .resultados footer, .agendar form, #unidades h2, #unidades li`)) {
+    .planos > img, .planos h2, .planos li, .planos div > p, .planos .botao, .resultados header > *, .fotos, .resultados footer, .agendar form, #unidades h2, #unidades li`)) {
     bloco.classList.add('surge');
     vigia.observe(bloco);
   }
