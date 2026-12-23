@@ -234,20 +234,30 @@ h3 { font-weight: 700; font-size: 1.25rem; letter-spacing: -.01em; }
 .topo nav { display: flex; gap: 1.75rem; margin-left: auto; }
 .topo nav a { color: var(--grafite); font-weight: 500; text-decoration: none; padding: .5rem 0; background: linear-gradient(var(--vermelho), var(--vermelho)) 100% 100%/0 2px no-repeat; transition: background-size .35s cubic-bezier(.22, 1, .36, 1); }
 .topo nav a:hover, .topo nav a:focus-visible { background-position: 0 100%; background-size: 100% 2px; }
-.topo .botao { padding: .6rem 1.3rem; }
 /* Instagram no topo, só o símbolo; em tela larga fica no canto, fora da coluna do conteúdo */
-.topo .botao.insta { flex: none; width: 2.75rem; height: 2.75rem; min-height: 0; margin: 0; padding: 0; background: none; color: var(--vermelho); }
+.topo .botao.insta { flex: none; width: 2.75rem; height: 2.75rem; min-height: 0; padding: 0; background: none; color: var(--vermelho); }
 .topo .botao.insta::before { width: 2rem; height: 2rem; }
 .topo .botao.insta:hover { color: var(--vinho); }
 @media (min-width: 90rem) { .topo .botao.insta { position: absolute; right: 1rem; } }
-.flutuante { position: fixed; right: 1.25rem; bottom: 1.25rem; z-index: 6; width: 3.6rem; height: 3.6rem; padding: 0; border-color: #fff; box-shadow: 0 .4rem 1.2rem #0005; }
+.flutuante { cursor: pointer; position: fixed; right: 1.25rem; bottom: 1.25rem; z-index: 6; width: 3.6rem; height: 3.6rem; padding: 0; border-color: #fff; box-shadow: 0 .4rem 1.2rem #0005; }
 .flutuante::before { width: 1.8rem; height: 1.8rem; }
 .zap { cursor: pointer; }
 .zap::before { content: ""; background: currentColor; --icone: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z'/%3E%3C/svg%3E") center/contain no-repeat; -webkit-mask: var(--icone); mask: var(--icone); }
-#cidades { inset: auto 1.25rem 5.6rem auto; width: 17rem; max-height: calc(100vh - 6.6rem); padding: 1.1rem 1.25rem .6rem; border: 0; border-radius: 1.25rem; background: #fff; color: var(--grafite); box-shadow: 0 .6rem 2.4rem #0005; }
+#cidades { inset: 0; margin: auto; width: min(22rem, 100vw - 2.5rem); max-height: calc(100vh - 2.5rem); max-height: calc(100dvh - 2.5rem); overflow-y: auto; padding: 1.3rem 1.4rem .7rem; border: 0; border-radius: 1.25rem; background: #fff; color: var(--grafite); box-shadow: 0 .6rem 2.4rem #0005; }
 #cidades a { display: flex; align-items: center; min-height: 2.9rem; border-top: 1px solid #f0d5d6; color: var(--vinho); font-weight: 500; text-decoration: none; }
 #cidades a:hover { text-decoration: underline; text-underline-offset: .25rem; }
-#cidades p { margin-bottom: .7rem; font-weight: 700; }
+#cidades p { font-weight: 700; font-size: 1.2rem; }
+#cidades small { display: block; margin: .2rem 0 .9rem; color: var(--texto); font-size: .9rem; line-height: 1.4; }
+#cidades::backdrop { background: #14151a80; }
+#cidades a[aria-current="true"] { font-weight: 700; }
+#cidades a[aria-current="true"]::after { content: ""; width: 1.1rem; height: 1.1rem; margin-left: auto; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23a8040d' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12.5l5 5L20 6.5'/%3E%3C/svg%3E") center / contain no-repeat; }
+/* Botão da cidade: abre o painel de unidades. Pulsa até a pessoa escolher, para chamar o clique. */
+.cidade { display: inline-flex; align-items: center; gap: .55rem; min-height: 2.9rem; margin-bottom: 1.4rem; padding: .4rem 1.1rem .4rem .9rem; border: 2px solid var(--vermelho); border-radius: 99px; background: #fff; color: var(--vinho); font: 700 1rem/1.3 "Red Hat Text", sans-serif; cursor: pointer; }
+.cidade::before { content: ""; flex: none; width: 1.15rem; height: 1.4rem; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 24'%3E%3Cpath fill='%23e30713' d='M10 0a9 9 0 0 0-9 9c0 6.5 9 15 9 15s9-8.5 9-15a9 9 0 0 0-9-9z'/%3E%3Ccircle cx='10' cy='9' r='3.6' fill='%23fff'/%3E%3C/svg%3E") center / contain no-repeat; }
+.cidade::after { content: ""; flex: none; width: .75rem; height: .5rem; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8' fill='none' stroke='%23a8040d' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E") center / contain no-repeat; }
+.cidade:hover { background: var(--rosa); }
+.cidade:not(.escolhida) { animation: pulsa 1.8s 2.6s ease-in-out infinite; }
+@keyframes pulsa { 0%, 100% { transform: none; box-shadow: 0 0 0 0 #e3071366; } 50% { transform: scale(1.06); box-shadow: 0 0 0 .7rem #e3071300; } }
 
 /* Abertura */
 .abertura { position: relative; display: flex; align-items: center; min-height: min(42rem, calc(100svh - 5rem)); padding: 3rem var(--margem); overflow: hidden; }
@@ -299,6 +309,7 @@ h3 { font-weight: 700; font-size: 1.25rem; letter-spacing: -.01em; }
 .planos > img { display: block; width: 100%; max-width: 44rem; height: auto; -webkit-mask: linear-gradient(#0000, #000 18% 85%, #0000); mask: linear-gradient(#0000, #000 18% 85%, #0000); }
 .planos ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr)); gap: .75rem; margin: 1.8rem 0 1.4rem; }
 .planos .botao { margin-top: 1.4rem; }
+.planos li[hidden] { display: none; }
 .planos li { display: grid; justify-items: center; gap: .6rem; padding: 1rem .6rem .7rem; border: 1px solid #f0d5d6; border-radius: .9rem; background: #fff; color: var(--texto); font-size: .9rem; line-height: 1.2; text-align: center; }
 .planos li img { width: 100%; max-width: 7rem; height: 2.5rem; object-fit: contain; }
 
@@ -358,6 +369,7 @@ h3 { font-weight: 700; font-size: 1.25rem; letter-spacing: -.01em; }
   .abertura { flex-direction: column; align-items: stretch; padding: 2.2rem 0 0; min-height: 0; }
   .abertura::before { display: none; }
   .abertura .texto { width: auto; padding: 0 var(--margem); order: 0; }
+  .cidade { display: flex; width: fit-content; margin-inline: auto; }
   .abertura > img { position: static; order: 1; height: clamp(19rem, 60vw, 30rem); margin-top: 1.5rem; object-position: 78% 30%; }
   .tratamentos, .clinica, .planos, .resultados header { grid-template-columns: 1fr; }
   .planos { padding-top: clamp(3.5rem, 7vw, 6rem); }
@@ -368,10 +380,9 @@ h3 { font-weight: 700; font-size: 1.25rem; letter-spacing: -.01em; }
   html { scroll-padding-top: 4.25rem; }
   .topo { height: 4.25rem; gap: .75rem; }
   .topo > a:first-child { flex: none; padding: .5rem 0; }
-  .topo .marca { width: clamp(7.5rem, 100vw - 15.2rem, 11.25rem); }
+  .topo .marca { width: 11.25rem; }
   .planos ul { grid-template-columns: repeat(3, 1fr); gap: .5rem; }
   .planos li { padding: .8rem .4rem .6rem; font-size: .8rem; }
-  .topo .botao { padding: .3rem .8rem; font-size: .9rem; line-height: 1.2; text-align: center; }
   .abertura .acoes .botao { width: 100%; }
   .abertura .acoes .seta { justify-content: space-between; }
   .tratamentos .destaque > svg { height: auto; }
@@ -395,11 +406,13 @@ h3 { font-weight: 700; font-size: 1.25rem; letter-spacing: -.01em; }
 .intro .letras { animation: revela .45s .75s linear backwards; }
 .intro .abertura h1 span { animation: sobe-linha .75s 1.6s cubic-bezier(.22, 1, .36, 1) backwards; }
 .intro .abertura h1 span + span { animation-delay: 1.7s; }
-.intro :is(.topo nav a, .topo .botao, .abertura p, .abertura .acoes, .reais, .flutuante) { animation: entra .6s var(--espera, 1.8s) cubic-bezier(.22, 1, .36, 1) backwards; }
+.intro :is(.topo nav a, .topo .botao, .cidade, .abertura p, .abertura .acoes, .reais, .flutuante) { animation: entra .6s var(--espera, 1.8s) cubic-bezier(.22, 1, .36, 1) backwards; }
 .intro .topo nav a:nth-child(2) { --espera: 1.87s; }
 .intro .topo nav a:nth-child(3) { --espera: 1.94s; }
 .intro .topo nav a:nth-child(4) { --espera: 2.01s; }
 .intro .topo .botao { --espera: 2.08s; }
+.intro .cidade { --espera: 1.5s; }
+.intro .cidade:not(.escolhida) { animation: entra .6s 1.5s cubic-bezier(.22, 1, .36, 1) backwards, pulsa 1.8s 2.6s ease-in-out infinite; } /* a entrada não pode apagar o pulso */
 .intro .abertura .acoes { --espera: 1.9s; }
 .intro .reais { --espera: 2s; }
 .intro .flutuante { --espera: 2.3s; }
@@ -483,7 +496,6 @@ h3 { font-weight: 700; font-size: 1.25rem; letter-spacing: -.01em; }
     <a href="#planos">Planos</a>
     <a href="#resultados">Resultados</a>
   </nav>
-  <a class="botao" href="#unidades">Onde estamos</a>
   <a class="botao insta" href="https://www.instagram.com/clinicameudente/" aria-label="Instagram da Meu Dente"></a>
 </header>
 <script>
@@ -502,11 +514,12 @@ h3 { font-weight: 700; font-size: 1.25rem; letter-spacing: -.01em; }
   <section class="abertura">
     <img src="imagens/abertura.webp" srcset="imagens/abertura-960.webp 960w, imagens/abertura.webp 1672w" sizes="(max-width: 62rem) max(100vw, 34rem), 100vw" width="1672" height="941" fetchpriority="high" alt="Mulher sorrindo, relaxada, na cadeira do dentista">
     <div class="texto">
+      <button class="cidade" popovertarget="cidades">Escolha sua cidade</button>
       <h1><span>Seu sorriso em</span> <span>boas mãos</span></h1>
       <p>A Meu Dente faz implantes, próteses e facetas em sete cidades da Bahia. Escolha a sua e marque a consulta.</p>
       <div class="acoes">
         <a class="botao seta" href="#agendar" data-origem="pelo início da página">Agende sua consulta</a>
-        <a class="botao vazado" href="#clinica">Conheça a clínica</a>
+        <a class="botao vazado" href="#unidades">Nossas unidades</a>
       </div>
       <a class="reais" href="#resultados"><span><img src="imagens/risada-mini.webp" width="144" height="144" alt=""><img src="imagens/senhora-mini.webp" width="144" height="144" alt=""></span>Veja sorrisos de pacientes</a>
     </div>
@@ -629,33 +642,34 @@ h3 { font-weight: 700; font-size: 1.25rem; letter-spacing: -.01em; }
     </form>
     <div id="unidades">
       <h2>Nossas unidades</h2>
+      <!-- Em cada unidade: data-insta é o perfil dela no Instagram; data-planos são os planos que ela aceita ("todos" = a lista inteira da parte de planos, com os mesmos nomes de lá). Sem data-planos, o site manda perguntar à unidade. -->
       <ul>
-      <li>
+      <li data-planos="todos">
         <h3>Feira de Santana (Sampaio)</h3>
         <p>Av. Sampaio, 169, Centro<br>Próximo à loja da Claro</p>
         <div class="acoes"><a href="https://www.google.com/maps/search/?api=1&query=Av.+Sampaio+169+Centro+Feira+de+Santana+BA">Ver no mapa</a><a class="botao" href="https://wa.me/557531999030?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20consulta%20em%20Feira%20de%20Santana%20(Sampaio).%20Vim%20pelo%20site%2C%20pela%20lista%20de%20unidades.">Agendar no WhatsApp</a></div>
       </li>
-      <li>
+      <li data-planos="todos">
         <h3>Feira de Santana (Senhor dos Passos)</h3>
         <p>Av. Senhor dos Passos, 912, Centro<br>Na Galeria Marla</p>
         <div class="acoes"><a href="https://www.google.com/maps/search/?api=1&query=Av.+Senhor+dos+Passos+912+Centro+Feira+de+Santana+BA">Ver no mapa</a><a class="botao" href="https://wa.me/557531999030?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20consulta%20em%20Feira%20de%20Santana%20(Senhor%20dos%20Passos).%20Vim%20pelo%20site%2C%20pela%20lista%20de%20unidades.">Agendar no WhatsApp</a></div>
       </li>
-      <li>
+      <li data-insta="meudentecamacari" data-planos="BB Dental, Bradesco Dental, OdontoPrev, Privian">
         <h3>Camaçari</h3>
         <p>Rua Adelina de Sá, 402, Centro<br>Ao lado do Banco Itaú</p>
         <div class="acoes"><a href="https://www.google.com/maps/search/?api=1&query=Rua+Adelina+de+S%C3%A1+402+Centro+Cama%C3%A7ari+BA">Ver no mapa</a><a class="botao" href="https://wa.me/5571981232826?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20consulta%20em%20Cama%C3%A7ari.%20Vim%20pelo%20site%2C%20pela%20lista%20de%20unidades.">Agendar no WhatsApp</a></div>
       </li>
-      <li>
+      <li data-insta="meudenteirece">
         <h3>Irecê</h3>
         <p>Av. Adolfo Moitinho, 119, Centro</p>
         <div class="acoes"><a href="https://www.google.com/maps/search/?api=1&query=Meu+Dente+Irec%C3%AA%2C+Av.+Adolfo+Moitinho+119%2C+Irec%C3%AA+BA">Ver no mapa</a><a class="botao" href="https://wa.me/5574999248669?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20consulta%20em%20Irec%C3%AA.%20Vim%20pelo%20site%2C%20pela%20lista%20de%20unidades.">Agendar no WhatsApp</a></div>
       </li>
-      <li>
+      <li data-insta="meudentejacobina">
         <h3>Jacobina</h3>
         <p>Rua Senador Pedro Lago, 104, Centro</p>
         <div class="acoes"><a href="https://www.google.com/maps/search/?api=1&query=Clinica+Meu+Dente+-+Jacobina%2C+R.+Sen.+Pedro+Lago+104%2C+Jacobina+BA">Ver no mapa</a><a class="botao" href="https://wa.me/5574991400535?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20consulta%20em%20Jacobina.%20Vim%20pelo%20site%2C%20pela%20lista%20de%20unidades.">Agendar no WhatsApp</a></div>
       </li>
-      <li>
+      <li data-insta="meudentebarradaestiva">
         <h3>Barra da Estiva</h3>
         <p>Rua Dr. João Moisés de Oliveira, 46, Centro</p>
         <div class="acoes"><a href="https://www.google.com/maps/search/?api=1&query=R.+Dr.+J.+M.+de+Oliveira%2C+46%2C+Barra+da+Estiva+-+BA">Ver no mapa</a><a class="botao" href="https://wa.me/5577998036546?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20consulta%20em%20Barra%20da%20Estiva.%20Vim%20pelo%20site%2C%20pela%20lista%20de%20unidades.">Agendar no WhatsApp</a></div>
@@ -665,7 +679,7 @@ h3 { font-weight: 700; font-size: 1.25rem; letter-spacing: -.01em; }
         <p>Rua Cônego João Pedro, 190, Centro<br>Próximo ao Bradesco</p>
         <div class="acoes"><a href="https://www.google.com/maps/search/?api=1&query=Rua+C%C3%B4nego+Jo%C3%A3o+Pedro+190+Centro+Seabra+BA">Ver no mapa</a><a class="botao" href="https://ig.me/m/clinicameudente">Agendar no Instagram</a></div>
       </li>
-      <li>
+      <li data-insta="meudenteportoseguro">
         <h3>Porto Seguro</h3>
         <p>Rua da Matriz, 21, Frei Calixto<br>Próximo à Praça da Caixa d'Água</p>
         <div class="acoes"><a href="https://www.google.com/maps/search/?api=1&query=Rua+da+Matriz+21+Frei+Calixto+Porto+Seguro+BA">Ver no mapa</a><a class="botao" href="https://wa.me/5573998062636?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20consulta%20em%20Porto%20Seguro.%20Vim%20pelo%20site%2C%20pela%20lista%20de%20unidades.">Agendar no WhatsApp</a></div>
@@ -705,7 +719,7 @@ h3 { font-weight: 700; font-size: 1.25rem; letter-spacing: -.01em; }
 </footer>
 
 <button class="botao zap flutuante" popovertarget="cidades" aria-label="WhatsApp da Meu Dente"></button>
-<div id="cidades" popover><p>Fale com a unidade da sua cidade</p></div>
+<div id="cidades" popover><p>Escolha a sua cidade</p><small>O WhatsApp e o Instagram do site passam a ser os da unidade escolhida.</small></div>
 
 <script>
 // As cidades e os contatos vêm da lista de unidades: para mudar, edite só a lista.
@@ -731,17 +745,23 @@ document.addEventListener('click', e => {
   const a = e.target.closest('a[href^="http"]');
   if (a && a.host !== location.host) { a.target = '_blank'; a.rel = 'noopener'; }
 });
-const contatos = {};
+const contatos = {}, perfis = {}, aceitos = {}, opcoes = {};
+const painel = document.querySelector('#cidades');
+let paraContato; // o painel foi aberto por um botão de WhatsApp: depois de escolher, a pessoa segue para a conversa
 for (const li of document.querySelectorAll('#unidades li')) {
   const botao = li.querySelector('.botao');
   if (!botao) continue; // Rio Real ainda não inaugurou
   const cidade = li.querySelector('h3').textContent;
   contatos[cidade] = botao.href;
+  perfis[cidade] = li.dataset.insta || 'clinicameudente';
+  aceitos[cidade] = li.dataset.planos; // "todos", uma lista, ou nada se a unidade ainda não passou os planos dela
   form.cidade.add(new Option(cidade));
   const a = document.createElement('a'); // lista do botão flutuante do WhatsApp
   a.href = botao.href.replace('pela%20lista%20de%20unidades', 'pelo%20bot%C3%A3o%20do%20WhatsApp');
   a.textContent = botao.href.includes('wa.me') ? cidade : cidade + ' (pelo Instagram)';
-  document.querySelector('#cidades').append(a);
+  a.onclick = e => { escolhe(cidade); if (!paraContato) e.preventDefault(); painel.hidePopover(); };
+  opcoes[cidade] = a;
+  painel.append(a);
 }
 // "Ver no mapa" abre o mapa na própria linha. Ele só carrega no clique, para o site continuar leve.
 for (const a of document.querySelectorAll('#unidades a[href*="google.com/maps"]')) {
@@ -772,6 +792,36 @@ form.onsubmit = e => {
   if (url.includes('wa.me')) url = url.split('?')[0] + '?text=' + encodeURIComponent(`${saudacao()} Gostaria de agendar uma consulta em ${form.cidade.value}. Assunto: ${form.assunto.value}. Vim pelo site, ${origem}.`);
   window.open(url, '_blank', 'noopener');
 };
+
+// Cidade escolhida: fica guardada só no aparelho da pessoa. Com ela, o WhatsApp flutuante e os botões de Instagram vão direto para a unidade.
+// Sem escolha, tudo segue como antes: o WhatsApp abre o painel e o Instagram vai para o perfil principal.
+const pino = document.querySelector('.cidade'), zap = document.querySelector('.flutuante'), zapRodape = document.querySelector('.rodape button');
+const instas = document.querySelectorAll('a[href$="instagram.com/clinicameudente/"]');
+let escolhida;
+const escolhe = cidade => {
+  escolhida = cidade;
+  try { localStorage.cidade = cidade; } catch {}
+  pino.textContent = cidade;
+  pino.classList.add('escolhida');
+  for (const c in opcoes) opcoes[c].ariaCurrent = c === cidade;
+  for (const a of instas) a.href = `https://www.instagram.com/${perfis[cidade]}/`;
+  const whats = contatos[cidade].includes('wa.me'); // Seabra atende pelo Instagram
+  zap.classList.toggle('zap', whats);
+  zap.classList.toggle('insta', !whats);
+  zap.ariaLabel = `${whats ? 'WhatsApp' : 'Instagram'} da Meu Dente em ${cidade}`;
+  zapRodape.textContent = whats ? 'WhatsApp' : 'Mensagem no Instagram';
+  form.cidade.value = cidade;
+  form.cidade.onchange();
+  // Planos: só os que a unidade aceita. Sem a lista da unidade, fica a de Feira com o aviso.
+  const lista = aceitos[cidade], nome = cidade.split(' (')[0];
+  for (const li of document.querySelectorAll('.planos li')) li.hidden = lista && lista !== 'todos' && !lista.split(', ').includes(li.textContent);
+  document.querySelector('.planos div > p').textContent = lista ? `${nome} aceita estes e outros planos.` : `Essa lista é de Feira de Santana. Em ${nome}, pergunte à unidade se ela aceita o seu plano.`;
+};
+for (const b of document.querySelectorAll('[popovertarget="cidades"]')) b.addEventListener('click', e => {
+  paraContato = b !== pino;
+  if (paraContato && escolhida) { e.preventDefault(); opcoes[escolhida].click(); }
+});
+try { if (localStorage.cidade in contatos) escolhe(localStorage.cidade); } catch {}
 
 // Galeria de sorrisos: repete as fotos para a fila andar sem emenda. Quem pediu menos animação fica com a fila parada.
 if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
